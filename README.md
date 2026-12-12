@@ -10,7 +10,7 @@ MusicXML with [musescore-to-musicxml](https://github.com/Shanki200801/musescore-
 **Accuracy:** `verified` = every pitch checked against the sheet SVG. Others are raw OMR (Audiveris)
 output and may contain wrong notes or rhythms; compare against `sheets/` or the source page.
 
-**Rights:** scores are by their MuseScore uploaders, arrangements of third-party music. Personal study only; repo kept private.
+**Rights:** scores are by their MuseScore uploaders, arrangements of third-party music. Personal study only. If you are a rights holder or uploader and want something removed, open an issue.
 
 | Song | Notes | Verified | Sheet | MusicXML | Source |
 |---|---|---|---|---|---|
